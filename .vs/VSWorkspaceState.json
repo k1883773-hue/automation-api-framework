@@ -1,0 +1,17 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Pet_Store (2)",
+    "\\Pet_Store (2)\\Pet_Store",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\DataFactory",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\DataFactory\\Common",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\DataObject",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\EndPoints",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\Helpers",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\Tests",
+    "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\Tests\\User"
+  ],
+  "SelectedNode": "\\Pet_Store (2)\\Pet_Store\\Pet_Store\\Tests\\User\\PostUserWithArrayTests.cs",
+  "PreviewInSolutionExplorer": false
+}
